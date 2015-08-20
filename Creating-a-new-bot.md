@@ -9,7 +9,7 @@ groupmeconf = groupme_conf.GroupmeConf(group_id='GROUP_ID', bot_id='BOT_ID')
 
 weatherconf = weather_conf.WeatherConf(api_key='WEATHER_API_KEY', latitude='35.7806', longitude='-78.6389')
 
-s = settings.Settings(response_mgr_name='beasts', provider_name='groupme', groupme_conf=groupmeconf, weather_conf=weatherconf)
+s = settings.Settings(persona_name='beasts', provider_name='groupme', groupme_conf=groupmeconf, weather_conf=weatherconf)
 s.put()
 ```
 
